@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | My Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="about.css">
+</head>
+<body>
+
+  <div class="grid-container">
+
+    <div class="navbar">
+      <div id="logo">My Portfolio</div>
+      <button id="menu-btn" aria-label="Open menu">&#9776;</button>
+      <ul id="nav-list">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html"id ="active-btn">About</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+
+    <div class="image-section">
+      <img src="download.jpg" alt="Profile Picture">
+    </div>
+
+    <div class="text-section">
+      <ul>
+        <li class="intro">About me:</li>
+        <li class="name"><strong>Jeianrene S. Anacleto</strong></li>
+        <li class="age"><strong>I am 20 Year's Old</strong></li>
+        <li class="birth">Date of birth: March 26,2005</li>
+        <li class="place_of_birth">Place of Birth: Davao City</li>
+        <li class="civil_status">Civil Status: Single</li>
+      </ul>
+    </div>
+    
+    <div class="footer"></div>
+
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById('menu-btn');
+    const navList = document.getElementById('nav-list');
+    menuBtn.addEventListener('click', () => {
+      navList.classList.toggle('show');
+    });
+  </script>
+
+</body>
+</html>

@@ -2,6 +2,9 @@
   margin: 0;
   padding: 0;
 }
+#active-btn{
+  color:azure;
+}
 
 body {
   font-family: 'Merriweather', serif;
